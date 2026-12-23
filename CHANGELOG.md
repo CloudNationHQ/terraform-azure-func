@@ -1,5 +1,18 @@
 # Changelog
 
+## [4.1.0](https://github.com/CloudNationHQ/terraform-azure-func/compare/v4.0.0...v4.1.0) (2026-12-23)
+
+
+### Features
+
+* add end_to_end_tls_encryption_enabled to function apps and slots ([#106](https://github.com/CloudNationHQ/terraform-azure-func/issues/106)) ([e44f161](https://github.com/CloudNationHQ/terraform-azure-func/commit/e44f161a18ab34503fc25b612c98a784bf161e9a)), refs [#102](https://github.com/CloudNationHQ/terraform-azure-func/issues/102)
+* **deps:** bump github.com/klauspost/compress in /tests ([#108](https://github.com/CloudNationHQ/terraform-azure-func/issues/108)) ([4c98c08](https://github.com/CloudNationHQ/terraform-azure-func/commit/4c98c0831a02fe878614f6e37f13843a894fe005))
+
+
+### Bug Fixes
+
+* wrap ip restriction headers in list for provider compatibility ([#104](https://github.com/CloudNationHQ/terraform-azure-func/issues/104)) ([216cd0f](https://github.com/CloudNationHQ/terraform-azure-func/commit/216cd0f574d2c56245e3812f01a2e86a68155fc1))
+
 ## [4.0.0](https://github.com/CloudNationHQ/terraform-azure-func/compare/v3.3.0...v4.0.0) (2026-09-10)
 
 
